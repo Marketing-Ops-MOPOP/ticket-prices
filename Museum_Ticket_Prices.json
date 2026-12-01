@@ -179,7 +179,12 @@
     "URL": "https://store.mopop.org/tickets/44963",
     "Adult": "$34.95"
   },
-
+  {
+    "Date": "12/02/2026",
+    "Product": "Museum Closed",
+    "URL": "",
+    "Adult": ""
+  },
   {
     "Date": "12/03/2026",
     "Product": "General Admission",
