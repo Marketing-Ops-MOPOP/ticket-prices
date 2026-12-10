@@ -1,178 +1,4 @@
 [
-   {
-    "Date": "11/2/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44919",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/3/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44920",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/4/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44921",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/5/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44922",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/6/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44923",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/7/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44924",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/8/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44925",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/9/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44926",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/10/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44927",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/11/2026",
-    "Product": "MOPOP is closed",
-    "URL": "",
-    "Adult": ""
-  },
-  {
-    "Date": "11/12/2026",
-    "Product": "MOPOP is closed",
-    "URL": "",
-    "Adult": ""
-  },
-  {
-    "Date": "11/13/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44930",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/14/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44931",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/15/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44932",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/16/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44933",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/17/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44934",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/18/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44935",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/19/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44936",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/20/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44937",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/21/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44938",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/22/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44939",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/23/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44940",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/24/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44941",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/25/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44942",
-    "Adult": "$34.95"
-  },
-  {
-    "Date": "11/26/2026",
-    "Product": "MOPOP is closed",
-    "URL": "",
-    "Adult": ""
-  },
-  {
-    "Date": "11/27/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44943",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/28/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44944",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/29/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44945",
-    "Adult": "$39.95"
-  },
-  {
-    "Date": "11/30/2026",
-    "Product": "General Admission",
-    "URL": "https://store.mopop.org/tickets/44946",
-    "Adult": "$34.95"
-  },
  {
     "Date": "12/01/2026",
     "Product": "General Admission",
@@ -318,6 +144,12 @@
     "Adult": "$34.95"
   },
   {
+    "Date": "12/25/2026",
+    "Product": "Museum Closed",
+    "URL": "",
+    "Adult": ""
+  },
+  {
     "Date": "12/26/2026",
     "Product": "General Admission",
     "URL": "https://store.mopop.org/tickets/44987",
@@ -352,5 +184,191 @@
     "Product": "General Admission",
     "URL": "https://store.mopop.org/tickets/44992",
     "Adult": "$34.95"
+  },
+  {
+    "Date": "01/01/2027",
+    "Product": "Museum Closed",
+    "URL": "",
+    "Adult": ""
+  },
+  {
+    "Date": "01/02/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45075",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/03/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45076",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/04/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45077",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/05/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45078",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/06/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45079",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/07/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45080",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/08/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45081",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/09/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45082",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/10/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45083",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/11/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45084",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/12/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45085",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/13/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45086",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/14/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45087",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/15/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45088",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/16/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45089",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/17/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45090",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/18/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45091",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/19/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45092",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/20/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45093",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/21/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45094",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/22/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45095",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/23/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45096",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/24/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45097",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/25/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45098",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/26/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45099",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/27/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45100",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/28/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45101",
+    "Adult": "$34.95"
+  },
+  {
+    "Date": "01/29/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45102",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/30/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45103",
+    "Adult": "$39.95"
+  },
+  {
+    "Date": "01/31/2027",
+    "Product": "General Admission",
+    "URL": "https://store.mopop.org/tickets/45104",
+    "Adult": "$39.95"
   }
 ]
